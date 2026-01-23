@@ -1,5 +1,11 @@
-{
-  "users": [
 
+  "users": [
+    {
+      "id":1,
+      "name":"apple",
+      "surname":"red",
+      "photo_url":"https://cdn.shopify.com/s/files/1/0125/8261/7145/files/Ultraplush_V1_blue_Plush_Toy-SV5-P-1_1000x.png.webp?v=1741055084",
+      "balance": 0
+    }
   ]
-}
+
